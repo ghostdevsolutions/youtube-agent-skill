@@ -1,0 +1,10 @@
+{
+  "name": "youtube-agent",
+  "description": "Fifteen Claude skills for running a YouTube channel: scripts in your voice with scored openings, titles and thumbnail text checked as one pair, test thumbnails and captioned Shorts cut from your own footage, a cut list from your transcript, chapters that render, retention reading that finds the exact second viewers leave, comment replies, niche outliers, weekly stats, a channel audit and a humanizer. Nothing is posted without your yes.",
+  "version": "1.0.0",
+  "author": { "name": "GhostDevSolutions", "url": "https://github.com/GhostDevSolutions" },
+  "homepage": "https://github.com/GhostDevSolutions/youtube-agent-skill",
+  "repository": "https://github.com/GhostDevSolutions/youtube-agent-skill",
+  "license": "MIT",
+  "keywords": ["youtube", "shorts", "thumbnails", "titles", "scripts", "retention", "chapters", "seo"]
+}

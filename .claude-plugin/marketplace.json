@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "youtube-agent-skill",
+  "description": "A YouTube channel toolkit for Claude, by GhostDevSolutions",
+  "owner": { "name": "GhostDevSolutions", "url": "https://github.com/GhostDevSolutions" },
+  "plugins": [
+    {
+      "name": "youtube-agent",
+      "description": "Fifteen Claude skills for running a YouTube channel: scripts, titles, thumbnails, Shorts, edits, chapters, retention, comments, ideas and more.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/GhostDevSolutions/youtube-agent-skill"
+    }
+  ]
+}

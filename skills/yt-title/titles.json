@@ -1,0 +1,276 @@
+{
+ "about": "Title formulas. Each has a pattern, an example, when it fits, and regex patterns titles.py and yt-ideas use to recognise it. Add your own with the same fields.",
+ "formulas": [
+  {
+   "name": "I Tried X for 30 Days",
+   "pattern": "I Tried {thing} for 30 Days",
+   "example": "I Tried Waking Up at 5 AM for 30 Days",
+   "fits": "You did something for a while and can show what changed.",
+   "match": [
+    "\\bi tried\\b",
+    "\\bfor \\d+ (days|weeks|months)\\b"
+   ]
+  },
+  {
+   "name": "X vs Y",
+   "pattern": "{thing} vs {other thing}",
+   "example": "iPhone Camera vs a $2,000 Camera",
+   "fits": "Two things people already argue about.",
+   "match": [
+    "\\bvs\\.?\\b|\\bversus\\b"
+   ]
+  },
+  {
+   "name": "Stop Doing X",
+   "pattern": "Stop {doing thing}",
+   "example": "Stop Editing Your Videos Like This",
+   "fits": "A common habit that costs people something.",
+   "match": [
+    "^stop\\b"
+   ]
+  },
+  {
+   "name": "How I X",
+   "pattern": "How I {result}",
+   "example": "How I Edit a Video in One Hour",
+   "fits": "You got a result and the video shows the steps.",
+   "match": [
+    "^how i\\b"
+   ]
+  },
+  {
+   "name": "The Truth About X",
+   "pattern": "The Truth About {thing}",
+   "example": "The Truth About Making Money on YouTube",
+   "fits": "Something people only hear the good side of.",
+   "match": [
+    "\\bthe truth about\\b"
+   ]
+  },
+  {
+   "name": "X in 24 Hours",
+   "pattern": "{goal} in 24 Hours",
+   "example": "Learning to Draw in 24 Hours",
+   "fits": "A challenge with a clock on it.",
+   "match": [
+    "\\bin (24|48|72) hours\\b|\\bin (one|a single|1) day\\b"
+   ]
+  },
+  {
+   "name": "Why X Fails",
+   "pattern": "Why {thing} Fails",
+   "example": "Why Most New Channels Fail",
+   "fits": "A problem your viewer is afraid of.",
+   "match": [
+    "^why\\b.*\\b(fail|fails|failed|failing)\\b"
+   ]
+  },
+  {
+   "name": "$1 vs $1,000 X",
+   "pattern": "${low} vs ${high} {thing}",
+   "example": "$1 vs $1,000 Microphone",
+   "fits": "A cheap and an expensive version side by side.",
+   "match": [
+    "\\$\\d[\\d,]*\\s*vs\\.?\\s*\\$\\d"
+   ]
+  },
+  {
+   "name": "I Quit X",
+   "pattern": "I Quit {thing}",
+   "example": "I Quit Social Media for a Month",
+   "fits": "You stopped something and something changed.",
+   "match": [
+    "\\bi quit\\b"
+   ]
+  },
+  {
+   "name": "7 X Mistakes",
+   "pattern": "{number} {topic} Mistakes",
+   "example": "7 Beginner Editing Mistakes",
+   "fits": "A list your viewer can check themselves against.",
+   "match": [
+    "^\\d+\\b.*\\bmistakes?\\b"
+   ]
+  },
+  {
+   "name": "Watch This Before You X",
+   "pattern": "Watch This Before You {action}",
+   "example": "Watch This Before You Buy a Camera",
+   "fits": "Right before a decision that costs money or time.",
+   "match": [
+    "\\bwatch this before\\b"
+   ]
+  },
+  {
+   "name": "Is X Worth It?",
+   "pattern": "Is {thing} Worth It?",
+   "example": "Is YouTube Premium Worth It?",
+   "fits": "Something people are deciding to buy or try.",
+   "match": [
+    "\\bworth it\\b"
+   ]
+  },
+  {
+   "name": "X, Explained Simply",
+   "pattern": "{topic}, Explained Simply",
+   "example": "The YouTube Algorithm, Explained Simply",
+   "fits": "A topic people find confusing.",
+   "match": [
+    "\\bexplained\\b"
+   ]
+  },
+  {
+   "name": "The Easiest Way to X",
+   "pattern": "The Easiest Way to {goal}",
+   "example": "The Easiest Way to Get Your First 100 Subscribers",
+   "fits": "A goal people think is hard.",
+   "match": [
+    "\\bthe (easiest|simplest|fastest) way to\\b"
+   ]
+  },
+  {
+   "name": "I Built X",
+   "pattern": "I Built {thing}",
+   "example": "I Built a Studio in My Closet",
+   "fits": "You made something people can see.",
+   "match": [
+    "^i (built|made)\\b"
+   ]
+  },
+  {
+   "name": "Every X, Ranked",
+   "pattern": "Every {category}, Ranked",
+   "example": "Every Free Editing App, Ranked",
+   "fits": "A category with a lot of choices.",
+   "match": [
+    "\\branked\\b|\\btier list\\b"
+   ]
+  },
+  {
+   "name": "I Was Wrong About X",
+   "pattern": "I Was Wrong About {thing}",
+   "example": "I Was Wrong About Shorts",
+   "fits": "You changed your mind and can say why.",
+   "match": [
+    "\\bi was wrong\\b"
+   ]
+  },
+  {
+   "name": "X for Complete Beginners",
+   "pattern": "{topic} for Complete Beginners",
+   "example": "Video Editing for Complete Beginners",
+   "fits": "A start-here video for a broad topic.",
+   "match": [
+    "\\bfor (complete |total |absolute )?beginners\\b"
+   ]
+  },
+  {
+   "name": "Do This, Not That",
+   "pattern": "{topic}: Do This, Not That",
+   "example": "Lighting: Do This, Not That",
+   "fits": "Clear right and wrong ways you can show side by side.",
+   "match": [
+    "\\bdo this,? not that\\b"
+   ]
+  },
+  {
+   "name": "100 Days of X",
+   "pattern": "100 Days of {thing}",
+   "example": "100 Days of Learning Guitar",
+   "fits": "A long effort with a visible before and after.",
+   "match": [
+    "\\b100 days\\b"
+   ]
+  },
+  {
+   "name": "The Only X You Need",
+   "pattern": "The Only {thing} You Need",
+   "example": "The Only Camera Settings You Need",
+   "fits": "People feel overwhelmed by options.",
+   "match": [
+    "\\bthe only\\b.*\\byou need\\b"
+   ]
+  },
+  {
+   "name": "Best X Under $Y",
+   "pattern": "Best {thing} Under ${price}",
+   "example": "Best Microphone Under $100",
+   "fits": "Buyers with a budget.",
+   "match": [
+    "\\bbest\\b.*\\bunder \\$\\d"
+   ]
+  },
+  {
+   "name": "I Tested X So You Don't Have To",
+   "pattern": "I Tested {thing} So You Don't Have To",
+   "example": "I Tested 10 AI Editors So You Don't Have To",
+   "fits": "Something slow or costly to test yourself.",
+   "match": [
+    "\\bso you don'?t have to\\b"
+   ]
+  },
+  {
+   "name": "How X Actually Works",
+   "pattern": "How {thing} Actually Works",
+   "example": "How YouTube Recommendations Actually Work",
+   "fits": "Something people use every day without understanding.",
+   "match": [
+    "\\bactually works?\\b|\\bhow\\b.*\\breally works?\\b"
+   ]
+  },
+  {
+   "name": "X Just Got Y",
+   "pattern": "{thing} Just Got {change}",
+   "example": "YouTube Shorts Just Got Longer",
+   "fits": "News: something changed this week.",
+   "match": [
+    "\\bjust got\\b|\\bjust changed\\b"
+   ]
+  },
+  {
+   "name": "Inside X",
+   "pattern": "Inside {place or thing}",
+   "example": "Inside a 1 Million Subscriber Studio",
+   "fits": "A place or process people never get to see.",
+   "match": [
+    "^inside\\b"
+   ]
+  },
+  {
+   "name": "X Is Dead",
+   "pattern": "{thing} Is Dead",
+   "example": "Long Intros Are Dead",
+   "fits": "A strong opinion you can back up in the video.",
+   "match": [
+    "\\bis dead\\b|\\bare dead\\b"
+   ]
+  },
+  {
+   "name": "What Happens When X",
+   "pattern": "What Happens When {event}",
+   "example": "What Happens When You Post Every Day",
+   "fits": "A question with a result people want to see.",
+   "match": [
+    "^what happens (when|if)\\b"
+   ]
+  },
+  {
+   "name": "The X Nobody Uses",
+   "pattern": "The {thing} Nobody Uses",
+   "example": "The YouTube Studio Feature Nobody Uses",
+   "fits": "A useful thing most people miss.",
+   "match": [
+    "\\bnobody (uses|knows|talks about)\\b"
+   ]
+  },
+  {
+   "name": "Beginner vs Pro X",
+   "pattern": "Beginner vs Pro {thing}",
+   "example": "Beginner vs Pro Video Editing",
+   "fits": "Show the gap between a beginner and someone skilled.",
+   "match": [
+    "\\bbeginner vs\\.? pro\\b|\\bamateur vs\\.? pro\\b"
+   ]
+  }
+ ]
+}
